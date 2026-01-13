@@ -1,0 +1,15 @@
+{
+  "name": "annapoorna",
+  "version": "1.0.0",
+  "description": "THIS REPOSITORY HOLDS A GROUP PROJECT EXECUTED BY TEAM PHOENIX AS ACCESSMENT FOR THE INTERNSHIP IN IBM SKILLSBUILD.",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
